@@ -1,12 +1,13 @@
 ## German providers for Cloudstream3
 
-This repository contains a collection of German providers for CloudStream3.
+This repository is a forked backup of [Bnyro´s repository](https://github.com/Bnyro/GermanProviders) which contains a collection of German providers for CloudStream3.
 
 ### Installation
-In order to install this repository, paste [this link](https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json) into the field for the repository URL in CloudStream's *Add repository* menu.
+In order to install this repository, paste [this link](https://raw.githubusercontent.com/Bnyro/GermanProviders/refs/heads/master/repo.json) into the field for the original repository URL by Bynro in CloudStream's *Add repository* menu.
+[Backup repository link](https://raw.githubusercontent.com/Cxwnx/GermanProvidersBackup/refs/heads/master/repo.json)
 
 ### Links
-[Official CloudStream repo](https://github.com/recloudstream/cloudstream) · [CloudStream Wiki](https://cloudstream.miraheze.org/wiki/Main_Page)
+[Official CloudStream repo](https://github.com/recloudstream/cloudstream) · [CloudStream Wiki](https://cloudstream.miraheze.org/wiki/Main_Page) · [German Providers Repository by Bnyro](https://github.com/Bnyro/GermanProviders)
 
 ### License
 [![GNU GPLv3 Image](https://www.gnu.org/graphics/gplv3-127x51.png)](http://www.gnu.org/licenses/gpl-3.0.en.html)
